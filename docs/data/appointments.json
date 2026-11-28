@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T15:00-03:00",
+  "checked_at": "2026-11-28T16:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -29,11 +29,6 @@
       "address": "Centro Cívico Costa Urbana Shopping, Av. Giannattasio km 21, local 003b",
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=238",
       "slots": [
-        {
-          "date": "2027-05-11",
-          "time": "12:30",
-          "label": "Martes 11 de mayo - 12:30 h"
-        },
         {
           "date": "2027-05-13",
           "time": "09:30",
