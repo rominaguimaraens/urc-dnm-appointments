@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T23:41-03:00",
+  "checked_at": "2026-12-01T00:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -181,19 +181,19 @@
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=109",
       "slots": [
         {
-          "date": "2026-12-02",
-          "time": "10:00",
-          "label": "Miércoles 2 de diciembre - 10:00 h"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "12:00",
-          "label": "Miércoles 2 de diciembre - 12:00 h"
-        },
-        {
           "date": "2026-12-03",
           "time": "10:00",
           "label": "Jueves 3 de diciembre - 10:00 h"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "10:00",
+          "label": "Miércoles 9 de diciembre - 10:00 h"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "12:00",
+          "label": "Miércoles 9 de diciembre - 12:00 h"
         }
       ],
       "status": "open"
