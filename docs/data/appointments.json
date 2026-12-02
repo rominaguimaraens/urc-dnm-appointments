@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T12:00-03:00",
+  "checked_at": "2026-12-02T13:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -19,19 +19,14 @@
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=238",
       "slots": [
         {
-          "date": "2027-05-31",
-          "time": "09:30",
-          "label": "Lunes 31 de mayo - 09:30 h"
+          "date": "2027-05-03",
+          "time": "12:30",
+          "label": "Lunes 3 de mayo - 12:30 h"
         },
         {
-          "date": "2027-06-02",
-          "time": "09:30",
-          "label": "Miércoles 2 de junio - 09:30 h"
-        },
-        {
-          "date": "2027-06-03",
-          "time": "11:30",
-          "label": "Jueves 3 de junio - 11:30 h"
+          "date": "2027-05-03",
+          "time": "13:30",
+          "label": "Lunes 3 de mayo - 13:30 h"
         }
       ],
       "status": "open"
@@ -61,11 +56,6 @@
       "address": "18 de Julio 428",
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=102",
       "slots": [
-        {
-          "date": "2027-04-30",
-          "time": "09:15",
-          "label": "Viernes 30 de abril - 09:15 h"
-        },
         {
           "date": "2027-05-04",
           "time": "12:15",
