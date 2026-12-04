@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T14:00-03:00",
+  "checked_at": "2026-12-04T15:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -103,11 +103,6 @@
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=101",
       "slots": [
         {
-          "date": "2027-04-07",
-          "time": "09:30",
-          "label": "Miércoles 7 de abril - 09:30 h"
-        },
-        {
           "date": "2027-04-08",
           "time": "09:30",
           "label": "Jueves 8 de abril - 09:30 h"
@@ -116,6 +111,11 @@
           "date": "2027-04-08",
           "time": "10:30",
           "label": "Jueves 8 de abril - 10:30 h"
+        },
+        {
+          "date": "2027-04-09",
+          "time": "09:30",
+          "label": "Viernes 9 de abril - 09:30 h"
         }
       ],
       "status": "open"
@@ -252,11 +252,6 @@
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=95",
       "slots": [
         {
-          "date": "2027-03-02",
-          "time": "11:30",
-          "label": "Martes 2 de marzo - 11:30 h"
-        },
-        {
           "date": "2027-03-03",
           "time": "09:30",
           "label": "Miércoles 3 de marzo - 09:30 h"
@@ -265,6 +260,11 @@
           "date": "2027-03-03",
           "time": "10:30",
           "label": "Miércoles 3 de marzo - 10:30 h"
+        },
+        {
+          "date": "2027-03-03",
+          "time": "11:30",
+          "label": "Miércoles 3 de marzo - 11:30 h"
         }
       ],
       "status": "open"
