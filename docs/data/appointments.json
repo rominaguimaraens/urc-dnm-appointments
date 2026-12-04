@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T22:00-03:00",
+  "checked_at": "2026-12-03T23:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -166,14 +166,14 @@
           "label": "Viernes 12 de marzo - 10:15 h"
         },
         {
-          "date": "2027-03-17",
+          "date": "2027-03-19",
           "time": "09:15",
-          "label": "Miércoles 17 de marzo - 09:15 h"
+          "label": "Viernes 19 de marzo - 09:15 h"
         },
         {
-          "date": "2027-03-17",
+          "date": "2027-03-19",
           "time": "10:15",
-          "label": "Miércoles 17 de marzo - 10:15 h"
+          "label": "Viernes 19 de marzo - 10:15 h"
         }
       ],
       "status": "open"
