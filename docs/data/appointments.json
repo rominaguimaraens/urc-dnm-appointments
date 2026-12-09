@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T12:00-03:00",
+  "checked_at": "2026-12-09T13:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -203,11 +203,6 @@
       "slots": [
         {
           "date": "2026-12-15",
-          "time": "10:00",
-          "label": "Martes 15 de diciembre - 10:00 h"
-        },
-        {
-          "date": "2026-12-15",
           "time": "12:00",
           "label": "Martes 15 de diciembre - 12:00 h"
         },
@@ -215,6 +210,11 @@
           "date": "2026-12-16",
           "time": "10:00",
           "label": "Miércoles 16 de diciembre - 10:00 h"
+        },
+        {
+          "date": "2026-12-16",
+          "time": "12:00",
+          "label": "Miércoles 16 de diciembre - 12:00 h"
         }
       ],
       "status": "open"
