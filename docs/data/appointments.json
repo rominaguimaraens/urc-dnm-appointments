@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T19:00-03:00",
+  "checked_at": "2026-12-09T20:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -21,8 +21,8 @@
         },
         {
           "date": "2027-06-09",
-          "time": "09:00",
-          "label": "Miércoles 9 de junio - 09:00 h"
+          "time": "11:00",
+          "label": "Miércoles 9 de junio - 11:00 h"
         }
       ],
       "status": "open"
@@ -81,16 +81,6 @@
           "date": "2027-05-13",
           "time": "09:15",
           "label": "Jueves 13 de mayo - 09:15 h"
-        },
-        {
-          "date": "2027-05-14",
-          "time": "09:15",
-          "label": "Viernes 14 de mayo - 09:15 h"
-        },
-        {
-          "date": "2027-05-14",
-          "time": "10:15",
-          "label": "Viernes 14 de mayo - 10:15 h"
         }
       ],
       "status": "open"
