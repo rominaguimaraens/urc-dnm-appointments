@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T16:00-03:00",
+  "checked_at": "2026-12-09T17:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -156,11 +156,6 @@
       "address": "18 de Julio y Roosevelt",
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=106",
       "slots": [
-        {
-          "date": "2027-03-23",
-          "time": "09:15",
-          "label": "Martes 23 de marzo - 09:15 h"
-        },
         {
           "date": "2027-03-24",
           "time": "09:15",
