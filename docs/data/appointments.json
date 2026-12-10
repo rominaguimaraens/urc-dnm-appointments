@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T18:00-03:00",
+  "checked_at": "2026-12-10T19:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -331,14 +331,14 @@
           "label": "Viernes 5 de febrero - 11:00 h"
         },
         {
-          "date": "2027-02-10",
+          "date": "2027-02-11",
           "time": "10:00",
-          "label": "Miércoles 10 de febrero - 10:00 h"
+          "label": "Jueves 11 de febrero - 10:00 h"
         },
         {
-          "date": "2027-02-10",
+          "date": "2027-02-11",
           "time": "11:00",
-          "label": "Miércoles 10 de febrero - 11:00 h"
+          "label": "Jueves 11 de febrero - 11:00 h"
         }
       ],
       "status": "open"
