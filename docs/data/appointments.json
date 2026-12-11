@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T09:00-03:00",
+  "checked_at": "2026-12-11T10:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -272,14 +272,14 @@
           "label": "Jueves 28 de enero - 09:30 h"
         },
         {
-          "date": "2027-01-28",
-          "time": "11:30",
-          "label": "Jueves 28 de enero - 11:30 h"
-        },
-        {
           "date": "2027-02-02",
           "time": "09:30",
           "label": "Martes 2 de febrero - 09:30 h"
+        },
+        {
+          "date": "2027-02-02",
+          "time": "11:30",
+          "label": "Martes 2 de febrero - 11:30 h"
         }
       ],
       "status": "open"
