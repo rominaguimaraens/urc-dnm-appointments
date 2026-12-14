@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T11:00-03:00",
+  "checked_at": "2026-12-14T12:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -36,11 +36,6 @@
       "slots": [
         {
           "date": "2027-06-09",
-          "time": "09:30",
-          "label": "Miércoles 9 de junio - 09:30 h"
-        },
-        {
-          "date": "2027-06-09",
           "time": "11:30",
           "label": "Miércoles 9 de junio - 11:30 h"
         },
@@ -48,6 +43,11 @@
           "date": "2027-06-16",
           "time": "09:30",
           "label": "Miércoles 16 de junio - 09:30 h"
+        },
+        {
+          "date": "2027-06-16",
+          "time": "10:30",
+          "label": "Miércoles 16 de junio - 10:30 h"
         }
       ],
       "status": "open"
@@ -70,11 +70,6 @@
       "slots": [
         {
           "date": "2027-02-23",
-          "time": "10:00",
-          "label": "Martes 23 de febrero - 10:00 h"
-        },
-        {
-          "date": "2027-02-23",
           "time": "11:30",
           "label": "Martes 23 de febrero - 11:30 h"
         },
@@ -82,6 +77,11 @@
           "date": "2027-03-02",
           "time": "10:00",
           "label": "Martes 2 de marzo - 10:00 h"
+        },
+        {
+          "date": "2027-03-02",
+          "time": "11:30",
+          "label": "Martes 2 de marzo - 11:30 h"
         }
       ],
       "status": "open"
