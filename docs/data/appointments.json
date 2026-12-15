@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T14:00-03:00",
+  "checked_at": "2026-12-15T15:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -61,18 +61,18 @@
       "slots": [
         {
           "date": "2027-05-03",
-          "time": "10:00",
-          "label": "Lunes 3 de mayo - 10:00 h"
-        },
-        {
-          "date": "2027-05-03",
-          "time": "11:00",
-          "label": "Lunes 3 de mayo - 11:00 h"
-        },
-        {
-          "date": "2027-05-03",
           "time": "12:00",
           "label": "Lunes 3 de mayo - 12:00 h"
+        },
+        {
+          "date": "2027-05-05",
+          "time": "11:00",
+          "label": "Miércoles 5 de mayo - 11:00 h"
+        },
+        {
+          "date": "2027-05-05",
+          "time": "12:00",
+          "label": "Miércoles 5 de mayo - 12:00 h"
         }
       ],
       "status": "open"
