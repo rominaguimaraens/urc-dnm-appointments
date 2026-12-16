@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T13:00-03:00",
+  "checked_at": "2026-12-16T15:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -10,11 +10,6 @@
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=107",
       "slots": [
         {
-          "date": "2027-06-21",
-          "time": "13:30",
-          "label": "Lunes 21 de junio - 13:30 h"
-        },
-        {
           "date": "2027-06-22",
           "time": "11:00",
           "label": "Martes 22 de junio - 11:00 h"
@@ -23,6 +18,11 @@
           "date": "2027-06-22",
           "time": "13:30",
           "label": "Martes 22 de junio - 13:30 h"
+        },
+        {
+          "date": "2027-06-23",
+          "time": "09:00",
+          "label": "Miércoles 23 de junio - 09:00 h"
         }
       ],
       "status": "open"
@@ -61,18 +61,18 @@
       "slots": [
         {
           "date": "2027-05-12",
-          "time": "11:00",
-          "label": "Miércoles 12 de mayo - 11:00 h"
-        },
-        {
-          "date": "2027-05-12",
-          "time": "12:00",
-          "label": "Miércoles 12 de mayo - 12:00 h"
-        },
-        {
-          "date": "2027-05-12",
           "time": "13:00",
           "label": "Miércoles 12 de mayo - 13:00 h"
+        },
+        {
+          "date": "2027-05-17",
+          "time": "10:00",
+          "label": "Lunes 17 de mayo - 10:00 h"
+        },
+        {
+          "date": "2027-05-17",
+          "time": "11:00",
+          "label": "Lunes 17 de mayo - 11:00 h"
         }
       ],
       "status": "open"
@@ -99,14 +99,14 @@
           "label": "Miércoles 19 de mayo - 09:30 h"
         },
         {
-          "date": "2027-05-19",
-          "time": "10:30",
-          "label": "Miércoles 19 de mayo - 10:30 h"
-        },
-        {
           "date": "2027-05-21",
           "time": "09:30",
           "label": "Viernes 21 de mayo - 09:30 h"
+        },
+        {
+          "date": "2027-05-21",
+          "time": "10:30",
+          "label": "Viernes 21 de mayo - 10:30 h"
         }
       ],
       "status": "open"
@@ -119,11 +119,6 @@
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=101",
       "slots": [
         {
-          "date": "2027-04-16",
-          "time": "10:30",
-          "label": "Viernes 16 de abril - 10:30 h"
-        },
-        {
           "date": "2027-04-20",
           "time": "09:30",
           "label": "Martes 20 de abril - 09:30 h"
@@ -132,6 +127,11 @@
           "date": "2027-04-20",
           "time": "10:30",
           "label": "Martes 20 de abril - 10:30 h"
+        },
+        {
+          "date": "2027-04-21",
+          "time": "09:30",
+          "label": "Miércoles 21 de abril - 09:30 h"
         }
       ],
       "status": "open"
@@ -203,18 +203,18 @@
       "slots": [
         {
           "date": "2027-01-13",
-          "time": "10:00",
-          "label": "Miércoles 13 de enero - 10:00 h"
-        },
-        {
-          "date": "2027-01-13",
           "time": "12:00",
           "label": "Miércoles 13 de enero - 12:00 h"
         },
         {
-          "date": "2027-01-14",
+          "date": "2027-01-19",
           "time": "10:00",
-          "label": "Jueves 14 de enero - 10:00 h"
+          "label": "Martes 19 de enero - 10:00 h"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "12:00",
+          "label": "Martes 19 de enero - 12:00 h"
         }
       ],
       "status": "open"
@@ -366,14 +366,14 @@
           "label": "Martes 25 de mayo - 11:00 h"
         },
         {
-          "date": "2027-05-26",
+          "date": "2027-05-27",
           "time": "10:00",
-          "label": "Miércoles 26 de mayo - 10:00 h"
+          "label": "Jueves 27 de mayo - 10:00 h"
         },
         {
-          "date": "2027-05-26",
+          "date": "2027-05-27",
           "time": "11:00",
-          "label": "Miércoles 26 de mayo - 11:00 h"
+          "label": "Jueves 27 de mayo - 11:00 h"
         }
       ],
       "status": "open"
