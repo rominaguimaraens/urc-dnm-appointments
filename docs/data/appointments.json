@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T20:00-03:00",
+  "checked_at": "2026-12-16T21:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -262,9 +262,9 @@
           "label": "Martes 16 de marzo - 09:30 h"
         },
         {
-          "date": "2027-03-17",
+          "date": "2027-03-18",
           "time": "09:30",
-          "label": "Miércoles 17 de marzo - 09:30 h"
+          "label": "Jueves 18 de marzo - 09:30 h"
         }
       ],
       "status": "open"
