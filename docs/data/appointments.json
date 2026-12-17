@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T15:00-03:00",
+  "checked_at": "2026-12-17T16:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -292,11 +292,6 @@
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=99",
       "slots": [
         {
-          "date": "2027-03-11",
-          "time": "09:30",
-          "label": "Jueves 11 de marzo - 09:30 h"
-        },
-        {
           "date": "2027-03-16",
           "time": "09:30",
           "label": "Martes 16 de marzo - 09:30 h"
@@ -305,6 +300,11 @@
           "date": "2027-03-16",
           "time": "10:30",
           "label": "Martes 16 de marzo - 10:30 h"
+        },
+        {
+          "date": "2027-03-17",
+          "time": "09:30",
+          "label": "Miércoles 17 de marzo - 09:30 h"
         }
       ],
       "status": "open"
@@ -344,14 +344,8 @@
       "department": "Rocha",
       "address": "Ruta 9 km 337",
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=97",
-      "slots": [
-        {
-          "date": "2027-05-27",
-          "time": "10:00",
-          "label": "Jueves 27 de mayo - 10:00 h"
-        }
-      ],
-      "status": "open"
+      "slots": [],
+      "status": "full"
     }
   ]
 }
