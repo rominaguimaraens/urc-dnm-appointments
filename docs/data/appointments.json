@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T14:00-03:00",
+  "checked_at": "2026-12-17T15:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -349,11 +349,6 @@
           "date": "2027-05-27",
           "time": "10:00",
           "label": "Jueves 27 de mayo - 10:00 h"
-        },
-        {
-          "date": "2027-05-27",
-          "time": "11:00",
-          "label": "Jueves 27 de mayo - 11:00 h"
         }
       ],
       "status": "open"
