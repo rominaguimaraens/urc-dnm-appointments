@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T07:00-03:00",
+  "checked_at": "2026-12-18T08:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -151,8 +151,14 @@
       "department": "Durazno",
       "address": "Rivera 621",
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=103",
-      "slots": [],
-      "status": "full"
+      "slots": [
+        {
+          "date": "2027-01-13",
+          "time": "10:00",
+          "label": "Miércoles 13 de enero - 10:00 h"
+        }
+      ],
+      "status": "open"
     },
     {
       "id": 106,
