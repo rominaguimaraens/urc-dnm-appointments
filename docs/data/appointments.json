@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T00:00-03:00",
+  "checked_at": "2026-12-18T01:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -11,11 +11,6 @@
       "slots": [
         {
           "date": "2027-06-22",
-          "time": "11:00",
-          "label": "Martes 22 de junio - 11:00 h"
-        },
-        {
-          "date": "2027-06-22",
           "time": "13:30",
           "label": "Martes 22 de junio - 13:30 h"
         },
@@ -23,6 +18,11 @@
           "date": "2027-06-23",
           "time": "10:00",
           "label": "Miércoles 23 de junio - 10:00 h"
+        },
+        {
+          "date": "2027-06-23",
+          "time": "11:00",
+          "label": "Miércoles 23 de junio - 11:00 h"
         }
       ],
       "status": "open"
