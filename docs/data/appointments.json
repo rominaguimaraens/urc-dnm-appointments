@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T16:00-03:00",
+  "checked_at": "2026-12-20T17:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -119,14 +119,14 @@
           "label": "Jueves 22 de abril - 09:30 h"
         },
         {
-          "date": "2027-04-22",
-          "time": "10:30",
-          "label": "Jueves 22 de abril - 10:30 h"
-        },
-        {
           "date": "2027-04-23",
           "time": "09:30",
           "label": "Viernes 23 de abril - 09:30 h"
+        },
+        {
+          "date": "2027-04-23",
+          "time": "10:30",
+          "label": "Viernes 23 de abril - 10:30 h"
         }
       ],
       "status": "open"
