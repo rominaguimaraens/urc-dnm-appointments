@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T15:00-03:00",
+  "checked_at": "2026-12-21T16:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -182,11 +182,6 @@
       "slots": [
         {
           "date": "2027-01-20",
-          "time": "10:00",
-          "label": "Miércoles 20 de enero - 10:00 h"
-        },
-        {
-          "date": "2027-01-20",
           "time": "12:00",
           "label": "Miércoles 20 de enero - 12:00 h"
         },
@@ -194,6 +189,11 @@
           "date": "2027-01-21",
           "time": "12:00",
           "label": "Jueves 21 de enero - 12:00 h"
+        },
+        {
+          "date": "2027-01-26",
+          "time": "10:00",
+          "label": "Martes 26 de enero - 10:00 h"
         }
       ],
       "status": "open"
