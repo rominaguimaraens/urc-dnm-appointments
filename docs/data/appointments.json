@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T13:59-03:00",
+  "checked_at": "2026-12-22T15:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -36,8 +36,8 @@
       "slots": [
         {
           "date": "2027-06-01",
-          "time": "13:30",
-          "label": "Martes 1 de junio - 13:30 h"
+          "time": "12:30",
+          "label": "Martes 1 de junio - 12:30 h"
         },
         {
           "date": "2027-06-02",
@@ -205,14 +205,14 @@
           "label": "Martes 30 de marzo - 10:00 h"
         },
         {
-          "date": "2027-03-31",
-          "time": "10:00",
-          "label": "Miércoles 31 de marzo - 10:00 h"
+          "date": "2027-04-06",
+          "time": "09:45",
+          "label": "Martes 6 de abril - 09:45 h"
         },
         {
-          "date": "2027-03-31",
-          "time": "11:00",
-          "label": "Miércoles 31 de marzo - 11:00 h"
+          "date": "2027-04-06",
+          "time": "10:45",
+          "label": "Martes 6 de abril - 10:45 h"
         }
       ],
       "status": "open"
