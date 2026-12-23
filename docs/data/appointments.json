@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T23:37-03:00",
+  "checked_at": "2026-12-23T00:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -85,8 +85,24 @@
       "department": "Colonia",
       "address": "Zorrilla de San Martín 343",
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=101",
-      "slots": [],
-      "status": "full"
+      "slots": [
+        {
+          "date": "2027-04-27",
+          "time": "09:30",
+          "label": "Martes 27 de abril - 09:30 h"
+        },
+        {
+          "date": "2027-04-27",
+          "time": "10:30",
+          "label": "Martes 27 de abril - 10:30 h"
+        },
+        {
+          "date": "2027-04-28",
+          "time": "09:30",
+          "label": "Miércoles 28 de abril - 09:30 h"
+        }
+      ],
+      "status": "open"
     },
     {
       "id": 108,
