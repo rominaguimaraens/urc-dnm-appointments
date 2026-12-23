@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T18:00-03:00",
+  "checked_at": "2026-12-23T19:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -8,14 +8,8 @@
       "address": "Oficina Central, Mercedes 1004",
       "note": "Residencia definitiva",
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=107",
-      "slots": [
-        {
-          "date": "2027-06-30",
-          "time": "09:00",
-          "label": "Miércoles 30 de junio - 09:00 h"
-        }
-      ],
-      "status": "open"
+      "slots": [],
+      "status": "full"
     },
     {
       "id": 238,
