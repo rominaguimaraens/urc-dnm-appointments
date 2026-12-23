@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T19:00-03:00",
+  "checked_at": "2026-12-22T21:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -323,14 +323,14 @@
           "label": "Viernes 4 de junio - 10:00 h"
         },
         {
-          "date": "2027-06-04",
-          "time": "11:00",
-          "label": "Viernes 4 de junio - 11:00 h"
-        },
-        {
           "date": "2027-06-08",
           "time": "10:00",
           "label": "Martes 8 de junio - 10:00 h"
+        },
+        {
+          "date": "2027-06-08",
+          "time": "11:00",
+          "label": "Martes 8 de junio - 11:00 h"
         }
       ],
       "status": "open"
