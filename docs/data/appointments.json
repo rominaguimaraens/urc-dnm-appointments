@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T00:29-03:00",
+  "checked_at": "2026-12-24T01:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -9,8 +9,7 @@
       "note": "Residencia definitiva",
       "url": "https://sae.minterior.gub.uy/sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=107",
       "slots": [],
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='sae.minterior.gub.uy', port=443): Max retries exceeded with url: /sae/agendarReserva/Paso1.xhtml?e=4&a=16&r=107 (Caused by NewConnectionError(\"HTTPSConnection(host='sae.minte"
+      "status": "full"
     },
     {
       "id": 238,
