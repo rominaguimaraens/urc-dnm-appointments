@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T16:00-03:00",
+  "checked_at": "2026-12-29T17:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -265,11 +265,6 @@
       "slots": [
         {
           "date": "2027-03-30",
-          "time": "09:30",
-          "label": "Martes 30 de marzo - 09:30 h"
-        },
-        {
-          "date": "2027-03-30",
           "time": "10:30",
           "label": "Martes 30 de marzo - 10:30 h"
         },
@@ -277,6 +272,11 @@
           "date": "2027-03-31",
           "time": "09:30",
           "label": "Miércoles 31 de marzo - 09:30 h"
+        },
+        {
+          "date": "2027-03-31",
+          "time": "10:30",
+          "label": "Miércoles 31 de marzo - 10:30 h"
         }
       ],
       "status": "open"
