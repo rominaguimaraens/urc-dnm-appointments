@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T00:00-03:00",
+  "checked_at": "2026-12-30T01:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -29,9 +29,9 @@
           "label": "Martes 8 de junio - 12:30 h"
         },
         {
-          "date": "2027-06-08",
-          "time": "13:30",
-          "label": "Martes 8 de junio - 13:30 h"
+          "date": "2027-06-09",
+          "time": "12:30",
+          "label": "Miércoles 9 de junio - 12:30 h"
         }
       ],
       "status": "open"
