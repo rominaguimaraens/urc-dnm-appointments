@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T10:00-03:00",
+  "checked_at": "2027-01-02T11:00-03:00",
   "offices": [
     {
       "id": 107,
@@ -344,14 +344,14 @@
           "label": "Miércoles 16 de junio - 10:00 h"
         },
         {
-          "date": "2027-06-16",
-          "time": "11:00",
-          "label": "Miércoles 16 de junio - 11:00 h"
-        },
-        {
           "date": "2027-06-17",
           "time": "10:00",
           "label": "Jueves 17 de junio - 10:00 h"
+        },
+        {
+          "date": "2027-06-17",
+          "time": "11:00",
+          "label": "Jueves 17 de junio - 11:00 h"
         }
       ],
       "status": "open"
